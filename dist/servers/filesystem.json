@@ -3,6 +3,7 @@
   "name": "Filesystem",
   "publisher": "modelcontextprotocol",
   "homepage": "https://github.com/modelcontextprotocol/servers",
+  "repository": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
   "verified": true,
   "category": "files",
   "tags": [
